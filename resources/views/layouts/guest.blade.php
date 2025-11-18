@@ -17,10 +17,22 @@
         <!-- Styles -->
         @livewireStyles
     </head>
-    <body>
-        <div class="font-sans text-gray-900 antialiased">
-            {{ $slot }}
-        </div>
+    <body class="font-sans antialiased">
+       
+          
+
+            <!-- Page Heading -->
+            @include('layouts.partials.header')
+            {{-- @include('navigation-menu') --}}
+
+            <!-- Page Content -->
+            <main class="container mx-auto px-5 flex flex-grow ">
+                {{ $slot }}
+            </main>
+       
+            @include('layouts.partials.footer')
+
+        @stack('modals')
 
         @livewireScripts
     </body>

@@ -1,0 +1,13 @@
+{
+    "launch": {
+
+        "configurations": [],
+        "compounds": []
+    },
+    "typescript.suggest.enabled": false,
+    "javascript.suggest.enabled": true,
+    "tailwindCSS.suggestions": true,
+    "python.autoComplete.extraPaths": [
+
+    ]
+}
