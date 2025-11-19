@@ -17,16 +17,17 @@
         <!-- Styles -->
         @livewireStyles
     </head>
-    <body class="font-sans antialiased">
+    <body class="font-sans antialiased bg-gray-900">
        
           
 
-            <!-- Page Heading -->
+           
             @include('layouts.partials.header')
-            {{-- @include('navigation-menu') --}}
+           
 
-            <!-- Page Content -->
-            <main class="container mx-auto px-5 flex flex-grow ">
+            @include('layouts.partials.hero')
+           
+            <main class="container mx-auto  flex flex-grow ">
                 {{ $slot }}
             </main>
        
